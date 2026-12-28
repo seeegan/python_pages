@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "fe66763636bd6c03",
+    "type": "split",
+    "children": [
+      {
+        "id": "fb99bc635cd474c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b697fdcb9a7721fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "lesson_1.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "lesson_1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4c95c6fb7801949e",
+    "type": "split",
+    "children": [
+      {
+        "id": "99c7d059eb4759ea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89d4e32bc6e307a1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "30a09991d7fe63e5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "db0fec0be5c3f1c3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 240.20147705078125
+  },
+  "right": {
+    "id": "5a8d32fbac0d8822",
+    "type": "split",
+    "children": [
+      {
+        "id": "29acc217fa71e5a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65f42322854a0b7c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CV/Sergey_Ganin_CV.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "fa4e1d4de7d83127",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "pages/Linux/Основные каталоги в Linux.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "f3ea4fb1771ce312",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "2101916653f06e3d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "b54c7948086833f0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "pages/Linux/Основные каталоги в Linux.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "audio-recorder:Начать/остановить запись": false
+    }
+  },
+  "active": "b697fdcb9a7721fe",
+  "lastOpenFiles": [
+    "pages/attachments/Pasted image 20261228115538.png",
+    "pages/attachments/Pasted image 20261228115058.png",
+    "pages/attachments/Pasted image 20261228114735.png",
+    "variables.md",
+    "lesson_1.md",
+    "pages/attachments/Pasted image 20261228113424.png",
+    "pages/attachments/Pasted image 20261228113012.png",
+    "pages/attachments/Pasted image 20261228112417.png",
+    "REPL.md",
+    "pages/attachments/Pasted image 20261227113853.png",
+    "pages/attachments/Pasted image 20261227112857.png",
+    "pages/attachments",
+    "pages",
+    "Добро пожаловать.md",
+    "README.md",
+    "Days/Day 1.md",
+    "Days",
+    "README.MD",
+    "k8s-hardway.md",
+    "roadmap.md",
+    "Jobs.md",
+    "weeks/week-1/day1/day_1.md",
+    "pages/Kubernetes/Worker Node/kube-proxy.md",
+    "pages/Kubernetes/Worker Node/Worker_node.md",
+    "pages/Kubernetes/Worker Node/kubelet.md",
+    "pages/attachments/Pasted image 20261126165755.png",
+    "pages/Kubernetes/Control Plane/kube-controller-manager.md",
+    "pages/Kubernetes/Worker Node",
+    "pages/Kubernetes/Control Plane/Control_plane.md",
+    "pages/Kubernetes/Control Plane/kube-scheduler.md",
+    "pages/Kubernetes/Control Plane/kube-apiserver.md",
+    "pages/Kubernetes/Control Plane/etcd.md",
+    "pages/attachments/Pasted image 20261126161507.png",
+    "pages/attachments/Pasted image 20261126161451.png",
+    "pages/Kubernetes/Архитектура.md",
+    "pages/Kubernetes/Control Plane",
+    "pages/Kubernetes/K8-base.md",
+    "pages/Kubernetes",
+    "pages/Docker/docker-build.md",
+    "pages/Docker/docker-install.md",
+    "CV/Sergey_Ganin_CV.pdf",
+    "pages/Linux/systemd.md",
+    "pages/Networks/Сети.md",
+    "pages/Networks",
+    "prepare",
+    "repeat"
+  ]
+}

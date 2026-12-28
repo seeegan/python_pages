@@ -1,0 +1,7 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "attachmentFolderPath": "pages/attachments",
+  "showLineNumber": true,
+  "promptDelete": false
+}
